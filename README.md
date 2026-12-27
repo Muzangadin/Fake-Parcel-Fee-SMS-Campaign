@@ -66,6 +66,15 @@ Identification of remaining threats and recommended monitoring activities to imp
 - Security Awareness Development
 - Defensive Security Practices
 
+## Key Findings
+
+- Sender Impersonation: The campaign uses a suspicious sender number to appear like a delivery notification.
+- Lookalike Domains: The messages contain domains designed to resemble the legitimate courier website.
+- Urgency and Fear: Fake deadlines, delivery holds, and return-to-sender threats pressure recipients into acting quickly.
+- Payment Fraud: Victims may be directed to fraudulent payment pages to expose card details and other sensitive information.
+- Malicious APK: One message promotes an untrusted Android application and encourages users to enable installation from unknown sources.
+_ Social Engineering: The campaign uses multiple manipulation techniques to increase the likelihood of victim interaction.
+  
 ## Project Deliverable
 
 The complete analysis report is available below:
