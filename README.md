@@ -1,7 +1,6 @@
-}
 # Fake Parcel-Fee SMS Campaign Analysis
 
-### Cybersecurity Internship – Logic Fast | 2026
+Cybersecurity Internship – Logic Fast | 2026
 
 ## Project Overview
 
@@ -23,14 +22,18 @@ All names, phone numbers, domains, and messages used in this project are fiction
 ## Key Areas of Analysis
 
 ### 1. Forensic Analysis
+
 Examination of three fictional SMS messages, focusing on:
+
 - Sender identity deception.
 - Lookalike domains and suspicious URLs.
 - Urgency and social engineering tactics.
 - Malicious APK download risks.
 
 ### 2. Impact Assessment
+
 A hypothetical attack chain illustrating how a simple parcel-fee message could lead to:
+
 - Financial fraud.
 - Payment card information theft.
 - One-time password (OTP) compromise.
@@ -38,16 +41,19 @@ A hypothetical attack chain illustrating how a simple parcel-fee message could l
 - Further social engineering attacks.
 
 ### 3. Security Awareness
-A practical staff awareness alert using the memorable rule:
+
+A practical security awareness alert using the memorable rule:
 
 HURRY – LINK – PAY
 
 ### 4. Payment Verification
+
 A structured verification procedure designed to prevent fraudulent parcel-fee payments.
 
 Includes a customer verification checklist that takes less than one minute.
 
 ### 5. Residual Risk & Monitoring
+
 Identification of remaining threats and recommended monitoring activities to improve detection and response.
 
 ## Skills Demonstrated
