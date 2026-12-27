@@ -68,9 +68,9 @@ Identification of remaining threats and recommended monitoring activities to imp
 
 ## Project Deliverable
 
-The complete analysis report is available in this repository:
+The complete analysis report is available below:
 
-Fake Parcel-Fee SMS Campaign Report (PDF)
+[Download the PDF Report](./Fake%20parcel%20fee%20SMS%20campaign%20report.pdf)
 
 ## Disclaimer
 
