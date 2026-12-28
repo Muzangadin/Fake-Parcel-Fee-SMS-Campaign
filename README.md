@@ -73,7 +73,7 @@ Identification of remaining threats and recommended monitoring activities to imp
 - Urgency and Fear: Fake deadlines, delivery holds, and return-to-sender threats pressure recipients into acting quickly.
 - Payment Fraud: Victims may be directed to fraudulent payment pages to expose card details and other sensitive information.
 - Malicious APK: One message promotes an untrusted Android application and encourages users to enable installation from unknown sources.
-_ Social Engineering: The campaign uses multiple manipulation techniques to increase the likelihood of victim
+_ Social Engineering: The campaign uses multiplemanipulation techniques to increase the likelihood of victim interactions.
 
 ## Project Deliverable
 
