@@ -75,13 +75,11 @@ Identification of remaining threats and recommended monitoring activities to imp
 - Malicious APK: One message promotes an untrusted Android application and encourages users to enable installation from unknown sources.
 _ Social Engineering: The campaign uses multiple manipulation techniques to increase the likelihood of victim interaction.
   
-## Project Deliverable
+## ## Project Deliverable
 
 The complete analysis report is available below:
 
-The complete analysis report is available below:
-
-[Download the PDF Report](./Fake%20parcel%20fee%20SMS%20campaign%20report.pd
+Download the PDF Report
 
 ‏
 ## Disclaimer
