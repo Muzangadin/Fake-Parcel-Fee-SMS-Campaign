@@ -79,7 +79,7 @@ _ Social Engineering: The campaign uses multiple manipulation techniques to incr
 
 The complete analysis report is available below:
 
-[Download the PDF Report](./Fake%20parcel%20fee%20SMS%20campaign%20report.pdf
+[Download the PDF Report](./Fake%20parcel%20fee%20SMS%20campaign%20report.pdf)
 ‏
 ## Disclaimer
 
